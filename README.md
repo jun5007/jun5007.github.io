@@ -13,11 +13,14 @@ The two routes use the same section order and factual scope. Language switches r
 
 ## Featured Work
 
-1. **AI Music Scout** — Individual local music search and recommendation service with a runnable 60-song synthetic demo, smoke test, and documented limits on human relevance and GPU quality. [Repository](https://github.com/jun5007/ai-music-scout).
-2. **Generative AI Package Dependency Analysis** — Team project using PyPI metadata, version snapshots, dependency information, and selected package distributions. A `PORTFOLIO_REFACTORED_VERSION` results-analysis Notebook clean-runs against the six published CSV files; the original collection and cleaning pipeline remains non-public.
-3. **Exchange Rate & Industry Return Analysis** — Team project covering assigned-stock data collection and preprocessing, shared-format consolidation, and Walk-Forward Validation co-developed with Minsung Lee. Related to one conference publication.
-4. **News/Search Trends & Stock Market Response** — Team project involving joint Naver search-volume and BIGKinds data collection, final data consolidation, and visualization by Seokjun Lee. A sanitized `PORTFOLIO_REFACTORED_VERSION` Notebook is public; source data remain excluded, so reproduction is conditional and historical results remain unverified.
-5. **DACON ETRI Human Understanding Challenge** — Individual competition entry. Public Leaderboard: **1st / 0.50143**; Final Private Leaderboard: **118th / 0.59183**. The public modular pipeline is a `PORTFOLIO_REFACTORED_VERSION`. The `test684` chain is the verified Public-best candidate, while the exact final submission selection has not been conclusively verified.
+1. **Generative AI Package Dependency Analysis** — Team project using PyPI metadata, version snapshots, dependency information, and selected package distributions. A `PORTFOLIO_REFACTORED_VERSION` results-analysis Notebook clean-runs against the six published CSV files; the original collection and cleaning pipeline remains non-public.
+2. **Exchange Rate & Industry Return Analysis** — Team project covering assigned-stock data collection and preprocessing, shared-format consolidation, and Walk-Forward Validation co-developed with Minsung Lee. Related to one conference publication.
+3. **News/Search Trends & Stock Market Response** — Team project involving joint Naver search-volume and BIGKinds data collection, final data consolidation, and visualization by Seokjun Lee. A sanitized `PORTFOLIO_REFACTORED_VERSION` Notebook is public; source data remain excluded, so reproduction is conditional and historical results remain unverified.
+4. **DACON ETRI Human Understanding Challenge** — Individual competition entry. Public Leaderboard: **1st / 0.50143**; Final Private Leaderboard: **118th / 0.59183**. The public modular pipeline is a `PORTFOLIO_REFACTORED_VERSION`. The `test684` chain is the verified Public-best candidate, while the exact final submission selection has not been conclusively verified.
+
+## Unfinished Experiment
+
+- **Evidence-Grounded Music Recommendation Prototype** — A personal prototype with a 60-song synthetic demo. Human-rated recommendation quality and full-scale performance remain unverified. [Experiment and retrospective](https://github.com/jun5007/ai-music-scout).
 
 ## Public Documentation
 
