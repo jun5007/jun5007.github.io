@@ -2,38 +2,37 @@
 
 # 이석준 — 포트폴리오 웹사이트
 
-[이석준의 한국어 포트폴리오](https://jun5007.github.io/ko/) 소스 저장소입니다. 선별한 AI·데이터 프로젝트, 대회 기록, 논문 1편, 자격 정보를 근거와 재현성 한계가 분명하게 드러나도록 정리했습니다.
+[이석준의 포트폴리오](https://jun5007.github.io/) 소스 저장소입니다. 응용 AI와 데이터사이언스 프로젝트, 경진대회 기록, 공동저자 논문 1편, 자격 정보를 소개합니다. 팀 성과와 개인 기여, 검증된 결과와 추가 재현이 필요한 부분을 구분합니다.
 
 ## 언어별 경로
 
 - English (기본): [https://jun5007.github.io/](https://jun5007.github.io/)
-- 한국어: [https://jun5007.github.io/ko/](https://jun5007.github.io/ko/)
+- 한국어: [https://jun5007.github.io/ko/](https://jun5007.github.io/)
 
-두 페이지는 같은 섹션 순서와 사실 범위를 사용합니다. 언어를 전환할 때는 가능한 경우 현재 섹션 위치를 유지합니다.
+두 페이지는 프로젝트 순서와 사실 범위를 일치시켜 관리합니다. 언어 전환 시 가능한 경우 현재 섹션 위치를 유지합니다.
 
-## 주요 작업
+## 주요 프로젝트
 
-1. **생성형 AI 패키지 의존성 분석** — PyPI 메타데이터, 버전 스냅샷, 의존성 정보, 일부 패키지 배포 파일을 이용한 팀 프로젝트입니다. 이석준은 데이터 수집·방법 제안·코드 통합·시각화를 맡았고, 발표는 엄용현 팀원이 담당했습니다. `PORTFOLIO_REFACTORED_VERSION` 공개 결과 분석 Notebook은 공개 CSV 6개로 깨끗한 전체 실행을 완료했으며, 원본 수집·정제 파이프라인은 공개하지 않았습니다.
-2. **환율 및 산업 수익률 분석** — 담당 데이터 전처리·통합, 초기 예측 프로토타입과 시각화를 수행하고 이민성과 최종 동조 정보 예측 파트를 공동 구현한 팀 프로젝트입니다. 학술대회 논문 1편과 관련되어 있습니다.
-3. **뉴스·검색량과 주식시장 반응 분석** — 네이버 검색량과 BIGKinds 데이터를 팀원들과 함께 수집하고, 이석준이 최종 데이터 정리와 시각화를 담당한 팀 프로젝트입니다. 정리된 `PORTFOLIO_REFACTORED_VERSION` Notebook은 공개했지만 원본 데이터는 제외되어 조건부 재현만 가능하며 과거 결과는 미검증 상태입니다.
-4. **DACON ETRI 휴먼이해 인공지능 챌린지** — 개인 참가 대회입니다. Public Leaderboard **1위 / 0.50143**, Final Private Leaderboard **118위 / 0.59183**을 기록했습니다. 공개 모듈형 파이프라인은 `PORTFOLIO_REFACTORED_VERSION`입니다. `test684` 계열은 확인된 Public 최고 후보이며, 실제 최종 제출 선택은 현재 기록만으로 확정되지 않았습니다.
+1. **[AI CASE FILE — LLM 기반 추리 게임](https://github.com/jun5007/AI-CASE-FILE)** — Qwen3-8B, QLoRA, Adaptive RAG, Qwen3-VL 이미지 관찰, FastAPI, Python 결정론적 사건 판정을 결합한 개인 응용 AI 시스템입니다. 프로젝트·시스템 방향 설정, 실험 결과 검토, 검증, 문서화, 공개 범위 점검을 담당했습니다. 저장소에는 서버 테스트 434개 통과 기록과 독립 Windows CPU 테스트 433개 통과 및 POSIX 전용 테스트 1개 제외 기록이 있습니다. CPU 체험은 실제 LLM/VLM 추론이 아닌 규칙 기반입니다. 새 Linux GPU 환경의 전체 모델 실행은 별도 검증이 필요합니다.
+2. **[환율 민감도 기반 클러스터링과 산업별 월간 수익률 예측](https://github.com/jun5007/exchange-rate-synchronization)** — 환율 민감도, 종목 군집화, 산업 간 동조 정보, 다음 달 수익률 예측을 연결한 4인 금융 데이터 연구입니다. 담당 종목 데이터 수집·전처리, 팀 데이터 통합, 초기 Walk-Forward 예측 프로토타입, 이민성과 동조 정보 기반 예측 파트 공동 구현, 시각화 및 발표자료 작업에 참여했습니다. KSCI 2025 하계학술대회 논문 공동저자입니다. 공개 R 코드는 포트폴리오용 재구성 구현이며 원 연구 파이프라인 전체가 아닙니다. 원본 데이터가 없어 공개 저장소만으로 과거 성능을 재검증할 수 없습니다.
+3. **[DACON ETRI 휴먼이해 인공지능 챌린지](https://github.com/jun5007/dacon-etri-human-understanding-2026)** — 개인 참가 프로젝트입니다. Public Leaderboard **1위 / 0.50143**, Final Private Leaderboard **118위 / 0.59183**을 기록했습니다. 공개 모듈형 LightGBM 파이프라인은 포트폴리오용 재구성 후보이며 실제 최종 제출 코드로 확정된 것은 아닙니다. 공개 점수와 비공개 데이터 일반화의 차이 및 조건부 재현 범위를 문서화했습니다.
+4. **[삼성전자·SK하이닉스 YouTube 담론 토픽 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis)** — 두 반도체 기업과 네 시기의 한국어 YouTube 댓글을 분석한 개인 수업 프로젝트입니다. 수집 댓글 7,296개 중 4,826개를 최종 분석에 사용했고, UMAP/HDBSCAN 8개 설정을 비교해 26개 토픽을 검토했습니다. LLM이 제안한 레이블을 키워드와 대표 문서로 확인했습니다. 원문 댓글과 주가 원본은 재배포하지 않아 공개 저장소만으로 당시 분석을 완전히 재현할 수 없습니다.
+5. **[생성형 AI 패키지 의존성 네트워크 분석](https://github.com/jun5007/genai-package-dependency-network)** — PyPI 메타데이터, 버전 스냅샷, 의존성 관계와 일부 패키지 구조 기록을 이용한 팀 프로젝트입니다. 공개 결과는 패키지 50개, 패키지별 스냅샷 250행, 의존성 관계 4,509건입니다. 데이터 수집, 분석 방법 제안, 팀 코드 통합, 시각화를 담당했으며 팀 발표는 다른 팀원이 진행했습니다. 공개 CSV 기반 결과 분석 Notebook은 실행할 수 있지만 원본 수집·정제 파이프라인은 공개하지 않았습니다.
 
-## 다른 공개 작업과 경험
+## 추가 공개 작업 및 경험
 
-- [반도체 YouTube 담론 토픽 분석](https://github.com/jun5007/semiconductor-youtube-topic-analysis) — 댓글 4,826개를 분석한 개인 수업 프로젝트이며 원문 댓글은 재배포하지 않습니다.
-- [TOUCHLINE 26](https://github.com/jun5007/touchline-26) — 공식 경기 사실과 자체 전술 적합도 추정을 구분한 인터랙티브 의사결정 도구입니다.
-- **GIGIL Metama 인턴십, 2026.06–07** — 발표용 프로토타입 구현, 팀원·팀장 피드백 반영, 영어 발표 경험을 기록합니다. 고객사·프로젝트 주제·내부 자료는 비공개이며 출시나 현장 성능을 주장하지 않습니다.
+- **[뉴스·검색량과 주식시장 반응 분석](https://github.com/jun5007/issue-stock-eda)** — 팀 EDA 프로젝트입니다. 공동 데이터 수집에 참여하고 최종 데이터 통합과 주요 시각화를 담당했습니다. 원본 데이터는 제외했으며 과거 수치는 미검증 기록으로 구분했습니다.
+- **[근거 검증형 음악 추천 실험](https://github.com/jun5007/ai-music-scout)** — 자연어 취향 구조화, 메타데이터 검색, Python 검증 규칙, FastAPI 데모를 연결한 개인 미완료 프로토타입입니다. 5,000곡 의미 검색 파일럿과 합성 60곡 데모를 기록했으며, 사람 평가 기반 추천 품질과 전체 규모 성능은 검증하지 않았습니다.
+- **GIGIL Metama — AI & Innovation 인턴, 2026년 6–7월** — AI/ML 접근법, 데이터 요구사항, UX 방향과 구현 기술 옵션을 조사했습니다. 팀장 피드백을 반영해 발표자료를 개선하고 영어 발표를 진행했습니다. 고객사, 프로젝트 주제, 내부 데이터와 자료는 비공개이며 상용 출시나 현장 성능을 주장하지 않습니다.
 
-## 공개 문서
+## 경진대회 기록
 
-- [English GitHub Profile](https://github.com/jun5007)
-- [한국어 GitHub 프로필](https://github.com/jun5007/jun5007/blob/main/README.ko.md)
-- [Generative AI Project Repository](https://github.com/jun5007/genai-package-dependency-network)
-- [생성형 AI 공개 결과 분석 Notebook](https://github.com/jun5007/genai-package-dependency-network/blob/main/notebooks/01_public_results_analysis.ipynb)
-- [생성형 AI 프로젝트 한국어 문서](https://github.com/jun5007/genai-package-dependency-network/blob/main/README.ko.md)
-- [주식 EDA 정리된 공개용 Notebook](https://github.com/jun5007/issue-stock-eda/blob/main/notebooks/01_team_integrated_analysis.ipynb)
-- [ETRI Reproducibility Repository](https://github.com/jun5007/dacon-etri-human-understanding-2026)
-- [ETRI 한국어 문서](https://github.com/jun5007/dacon-etri-human-understanding-2026/blob/main/README.ko.md)
+실제 웹사이트에서는 개인 경진대회 성과를 프로젝트 저장소와 구분해 소개합니다. 해당하는 경우 Public과 Final Private 결과를 따로 표시하며, Public 순위를 비공개 데이터 일반화 성능의 증거로 해석하지 않습니다.
+
+## 논문 및 자격 정보
+
+- **논문:** “환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측,” *한국컴퓨터정보학회 2025 하계학술대회 논문집*, 33(2), 959–961. 이석준의 역할은 **공동저자(Co-author)**입니다. [DBpia 논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+- **Google Analytics Certification:** **2026-06-12** 발급, **2027-06-12**까지 유효합니다. 인증서 ID와 PDF는 공개하지 않습니다.
 
 ## 사이트 파일
 
@@ -41,10 +40,13 @@
 - `ko/index.html`: 한국어 페이지
 - `styles.css`: 공통 반응형 스타일
 - `language.js`: 섹션 위치를 유지하는 공통 언어 전환 스크립트
-- `projects/genai-package-dependency/`: 보존된 공개 스냅샷이며 독립 저장소를 기준 문서로 사용
-- `docs/BILINGUAL_MAINTENANCE.md`: 두 언어 버전을 함께 관리하기 위한 체크리스트
+- `projects/genai-package-dependency/`: 보존된 공개 스냅샷이며 독립 저장소를 기준으로 사용
+- `docs/BILINGUAL_MAINTENANCE.md`: 양쪽 언어 버전을 함께 관리하기 위한 체크리스트
 
-## 논문 및 자격 정보 범위
+## 포트폴리오 및 프로필
 
-- 논문은 “환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측” 1편만 표시하며, 이석준의 역할은 **Co-author**입니다.
-- Google Analytics Certification은 **2026-06-12**에 발급되어 **2027-06-12**까지 유효합니다. 인증서 ID와 PDF는 공개하지 않습니다.
+- [실제 포트폴리오 — English](https://jun5007.github.io/)
+- [실제 포트폴리오 — 한국어](https://jun5007.github.io/ko/)
+- [GitHub 프로필](https://github.com/jun5007)
+
+실제 웹사이트에서 공개 검토 대상으로 연결한 프로젝트만 여기에 소개합니다. 비공개 팀 저장소와 기밀 인턴십 검토 자료는 의도적으로 제외합니다.
