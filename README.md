@@ -2,42 +2,37 @@
 
 # Seokjun Lee — Portfolio Website
 
-Source repository for [Seokjun Lee's English portfolio](https://jun5007.github.io/). The site presents selected AI and data projects, competition records, one publication, and a certification with an emphasis on clear evidence and reproducibility limits.
+Source repository for [Seokjun Lee's portfolio](https://jun5007.github.io/). The portfolio highlights selected applied-AI and data-science projects, competition records, one co-authored publication, and a certification. It distinguishes individual contributions from team outcomes and verified results from work that still requires reproduction.
 
 ## Language Routes
 
 - English (default): [https://jun5007.github.io/](https://jun5007.github.io/)
-- 한국어: [https://jun5007.github.io/ko/](https://jun5007.github.io/ko/)
+- 한국어: [https://jun5007.github.io/ko/](https://jun5007.github.io/)
 
-The two routes use the same section order and factual scope. Language switches retain the current section anchor when possible.
+The two pages are maintained with the same project order and factual scope. Language switches retain the current section anchor when possible.
 
-## Featured Work
+## Featured Projects
 
-1. **Generative AI Package Dependency Analysis** — Team project using PyPI metadata, version snapshots, dependency information, and selected package distributions. Seokjun Lee contributed data collection, analysis ideas, code integration, and visualizations; Yonghyeon Eom presented the work. A `PORTFOLIO_REFACTORED_VERSION` results-analysis Notebook clean-runs against the six published CSV files; the original collection and cleaning pipeline remains non-public.
-2. **Exchange Rate & Industry Return Analysis** — Team project covering assigned-stock preprocessing and consolidation, an initial forecasting prototype, visualization, and the final synchronization-aware prediction component co-implemented with Minsung Lee. Related to one conference publication.
-3. **News/Search Trends & Stock Market Response** — Team project involving joint Naver search-volume and BIGKinds data collection, final data consolidation, and visualization by Seokjun Lee. A sanitized `PORTFOLIO_REFACTORED_VERSION` Notebook is public; source data remain excluded, so reproduction is conditional and historical results remain unverified.
-4. **DACON ETRI Human Understanding Challenge** — Individual competition entry. Public Leaderboard: **1st / 0.50143**; Final Private Leaderboard: **118th / 0.59183**. The public modular pipeline is a `PORTFOLIO_REFACTORED_VERSION`. The `test684` chain is the verified Public-best candidate, while the exact final submission selection has not been conclusively verified.
+1. **[AI CASE FILE — LLM-Powered Detective Game](https://github.com/jun5007/AI-CASE-FILE)** — An individual applied-AI system combining Qwen3-8B, QLoRA, Adaptive RAG, Qwen3-VL image observation, FastAPI, and deterministic Python case evaluation. My documented contribution includes project/system direction, experiment review, validation, documentation, and release-scope review. The repository records 434 passing server tests and 433 passing independent Windows CPU tests with one POSIX-only test excluded. The CPU experience is rule-based, not live LLM/VLM inference; a clean Linux GPU deployment and full model run require separate verification.
+2. **[Exchange-Rate Sensitivity & Industry Return Analysis](https://github.com/jun5007/exchange-rate-synchronization)** — A four-person financial-data research project connecting exchange-rate sensitivity, stock clustering, industry synchronization, and next-month return forecasting. My contribution included assigned-stock data collection/preprocessing, team-data consolidation, an initial Walk-Forward forecasting prototype, joint implementation of the synchronization-aware prediction component, visualizations, and presentation materials. Related to one KSCI Summer Conference 2025 co-authored paper. The public R implementation is a portfolio reconstruction, not the complete original pipeline; source data are not included and historical performance has not been independently revalidated from this repository.
+3. **[ETRI Human Understanding AI Challenge](https://github.com/jun5007/dacon-etri-human-understanding-2026)** — Individual competition project. Public Leaderboard: **1st / 0.50143**; Final Private Leaderboard: **118th / 0.59183**. The public modular LightGBM pipeline is a portfolio-refactored candidate, not the confirmed final-submission code. The repository documents conditional reproduction and the difference between public feedback and unseen-split generalization.
+4. **[YouTube Topic Analysis of Samsung Electronics and SK Hynix](https://github.com/jun5007/semiconductor-youtube-topic-analysis)** — An individual course project analyzing Korean-language YouTube discussion across two semiconductor companies and four time periods. From 7,296 collected comments, 4,826 passed the final analysis filters; eight UMAP/HDBSCAN configurations were compared and 26 topics were reviewed. LLM-suggested labels were checked against keywords and representative documents. Raw comments and source price data are not redistributed, so the historical analysis is not fully reproducible from the public repository alone.
+5. **[Generative AI Package Dependency Network Analysis](https://github.com/jun5007/genai-package-dependency-network)** — A team project using PyPI metadata, version snapshots, dependency edges, and selected package-structure records. Public outputs include 50 package profiles, 250 package-by-snapshot version rows, and 4,509 dependency edges. My contribution included data collection, analysis-method ideas, code integration, and visualizations; the team presentation was delivered by another member. The public results Notebook runs against the published CSV outputs, but the original collection and cleaning pipeline is not public.
 
 ## Additional Public Work and Experience
 
-- [YouTube semiconductor topic analysis](https://github.com/jun5007/semiconductor-youtube-topic-analysis) — An individual course project with 4,826 analyzed comments and 26 topics; raw comments are not redistributed.
-- [TOUCHLINE 26](https://github.com/jun5007/touchline-26) — An interactive decision tool that separates official match facts from its own tactical-fit estimates.
-- **GIGIL Metama internship, June–July 2026** — Seokjun Lee built a presentation prototype, incorporated teammate and lead feedback, and presented in English. The client, project topic, and internal materials are confidential; no product launch or field performance is claimed.
+- **[News, Search Trends & Stock-Market Response](https://github.com/jun5007/issue-stock-eda)** — Team EDA project. I contributed to joint data collection, completed final data consolidation, and produced the main visualizations. Original data are excluded; historical numerical findings are explicitly marked as unverified.
+- **[Evidence-Grounded Music Recommendation Prototype](https://github.com/jun5007/ai-music-scout)** — An individual unfinished prototype connecting natural-language preference parsing, metadata search, Python validation rules, and a FastAPI demo. A 5,000-song semantic-search pilot and 60-song synthetic demo are documented; human-rated recommendation quality and full-scale performance are not verified.
+- **GIGIL Metama — AI & Innovation Intern, June–July 2026** — Researched AI/ML approaches, data requirements, UX direction, and implementation options; incorporated team-lead feedback into presentation materials and presented in English. Client identity, project topic, internal data, and materials remain confidential. No commercial launch or field-performance claim is made.
 
-## Unfinished Experiment
+## Competition Records
 
-- **Evidence-Grounded Music Recommendation Prototype** — A personal prototype with a 60-song synthetic demo. Human-rated recommendation quality and full-scale performance remain unverified. [Experiment and retrospective](https://github.com/jun5007/ai-music-scout).
+The live portfolio lists individual competition outcomes separately from the project repositories. Public-stage and Final Private results are shown separately where applicable; a Public leaderboard position is not presented as evidence of private-set generalization.
 
-## Public Documentation
+## Publication and Certification
 
-- [English GitHub profile](https://github.com/jun5007)
-- [한국어 GitHub 프로필](https://github.com/jun5007/jun5007/blob/main/README.ko.md)
-- [Generative AI project repository](https://github.com/jun5007/genai-package-dependency-network)
-- [Generative AI public results-analysis Notebook](https://github.com/jun5007/genai-package-dependency-network/blob/main/notebooks/01_public_results_analysis.ipynb)
-- [생성형 AI 프로젝트 한국어 문서](https://github.com/jun5007/genai-package-dependency-network/blob/main/README.ko.md)
-- [Stock EDA public refactored Notebook](https://github.com/jun5007/issue-stock-eda/blob/main/notebooks/01_team_integrated_analysis.ipynb)
-- [ETRI reproducibility repository](https://github.com/jun5007/dacon-etri-human-understanding-2026)
-- [ETRI 한국어 문서](https://github.com/jun5007/dacon-etri-human-understanding-2026/blob/main/README.ko.md)
+- **Publication:** “환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측,” *Proceedings of the KSCI Summer Conference 2025*, 33(2), 959–961. My role is **Co-author**. [DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337990)
+- **Google Analytics Certification:** Issued **2026-06-12**, valid through **2027-06-12**. The certificate ID and PDF are not public.
 
 ## Site Files
 
@@ -48,7 +43,10 @@ The two routes use the same section order and factual scope. Language switches r
 - `projects/genai-package-dependency/`: Preserved public snapshot; the standalone repository is canonical
 - `docs/BILINGUAL_MAINTENANCE.md`: Checklist for keeping both language versions aligned
 
-## Publication and Certification Scope
+## Portfolio and Profiles
 
-- The portfolio lists exactly one publication: “환율 민감도 기반 클러스터링과 동조지수를 이용한 산업별 월간 수익률 예측.” Seokjun Lee's role is **Co-author**.
-- The Google Analytics Certification was issued on **2026-06-12** and expires on **2027-06-12**. The certificate ID and PDF are not public.
+- [Live portfolio — English](https://jun5007.github.io/)
+- [Live portfolio — 한국어](https://jun5007.github.io/ko/)
+- [GitHub profile](https://github.com/jun5007)
+
+Only projects linked from the live portfolio and intended for public review are described here. Private team repositories and confidential internship review materials are intentionally excluded.
