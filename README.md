@@ -7,7 +7,7 @@ Source repository for [Seokjun Lee's portfolio](https://jun5007.github.io/). The
 ## Language Routes
 
 - English (default): [https://jun5007.github.io/](https://jun5007.github.io/)
-- 한국어: [https://jun5007.github.io/ko/](https://jun5007.github.io/)
+- 한국어: [https://jun5007.github.io/ko/](https://jun5007.github.io/ko/)
 
 The two pages are maintained with the same project order and factual scope. Language switches retain the current section anchor when possible.
 
