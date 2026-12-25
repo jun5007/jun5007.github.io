@@ -27,6 +27,18 @@ The two pages are maintained with the same project order and factual scope. Lang
 
 ## Competition Records
 
+[Official DACON profile](https://dacon.io/myprofile/538894/competition) — seven verified ranked competitions (2026-12-25).
+
+| Repository | Official rank | Official competition |
+|---|---|---|
+| [ETRI Human Understanding AI](https://github.com/jun5007/dacon-etri-human-understanding-2026) | 118/409 | [DACON](https://dacon.io/competitions/official/236690/overview/) |
+| [2026 SKKU Multimodal AI Bias Challenge](https://github.com/jun5007/dacon-2026-multimodal-ai-bias) | 33/263 (상위 12.5%) | [DACON](https://dacon.io/competitions/official/236722/overview/) |
+| [2026 Samsung SCPC AI Challenge](https://github.com/jun5007/dacon-2026-samsung-scpc-ai) | 215/640 (상위 33.6%) | [DACON](https://dacon.io/competitions/official/236730/overview/) |
+| [BARAM 2026 Wind Power Forecasting](https://github.com/jun5007/dacon-2026-baram-wind-forecast) | 43/985 (상위 4.4%) | [DACON](https://dacon.io/competitions/official/236727/overview/) |
+| [2025 Newspaper & Broadcasting Reader Analysis](https://github.com/jun5007/dacon-2025-news-reader-analysis) | 13/46 (상위 28.3%) | [DACON](https://dacon.io/competitions/official/236606/overview/) |
+| [2026 Port AI Entity Matching](https://github.com/jun5007/dacon-2026-port-ai-matching) | 322/468 (상위 68.8%) | [DACON](https://dacon.io/competitions/official/236771/overview/) |
+| [2026 Deepvoice Detection](https://github.com/jun5007/dacon-2026-deepvoice-detection) | 372/480 (상위 77.5%) | [DACON](https://dacon.io/competitions/official/236749/overview/) |
+
 The live portfolio lists individual competition outcomes separately from the project repositories. Public-stage and Final Private results are shown separately where applicable; a Public leaderboard position is not presented as evidence of private-set generalization.
 
 ## Publication and Certification
