@@ -23,9 +23,21 @@
 
 - **[뉴스·검색량과 주식시장 반응 분석](https://github.com/jun5007/issue-stock-eda)** — 팀 EDA 프로젝트입니다. 공동 데이터 수집에 참여하고 최종 데이터 통합과 주요 시각화를 담당했습니다. 원본 데이터는 제외했으며 과거 수치는 미검증 기록으로 구분했습니다.
 - **[근거 검증형 음악 추천 실험](https://github.com/jun5007/ai-music-scout)** — 자연어 취향 구조화, 메타데이터 검색, Python 검증 규칙, FastAPI 데모를 연결한 개인 미완료 프로토타입입니다. 5,000곡 의미 검색 파일럿과 합성 60곡 데모를 기록했으며, 사람 평가 기반 추천 품질과 전체 규모 성능은 검증하지 않았습니다.
-- **GIGIL Metama — AI & Innovation 인턴, 2026년 6–7월** — AI/ML 접근법, 데이터 요구사항, UX 방향과 구현 기술 옵션을 조사했습니다. 팀장 피드백을 반영해 발표자료를 개선하고 영어 발표를 진행했습니다. 고객사, 프로젝트 주제, 내부 데이터와 자료는 비공개이며 상용 출시나 현장 성능을 주장하지 않습니다.
+- **GIGIL Metama — AI & Innovation 인턴, 2026년 6–7월** — AI/ML 접근법을 조사하고 GPT·Codex를 활용해 머신러닝 모델 및 Flask 웹 데모를 개발했습니다. 직원 대상 시연과 두 차례 영어 발표를 진행하고 피드백을 반영했습니다. 원본 코드는 현재 공개할 수 있는 형태로 확보되지 않았습니다. 고객사, 프로젝트 주제, 내부 데이터와 자료는 비공개이며 상용 출시나 현장 성능을 주장하지 않습니다.
 
 ## 경진대회 기록
+
+[DACON 공식 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) — 2026-12-25 확인된 공식 순위 등록 대회 7개.
+
+| 저장소 | 공식 순위 | 공식 대회 |
+|---|---|---|
+| [ETRI 휴먼이해 인공지능](https://github.com/jun5007/dacon-etri-human-understanding-2026) | 118/409 | [DACON](https://dacon.io/competitions/official/236690/overview/) |
+| [2026 성균관대 멀티모달 AI Bias](https://github.com/jun5007/dacon-2026-multimodal-ai-bias) | 33/263 (상위 12.5%) | [DACON](https://dacon.io/competitions/official/236722/overview/) |
+| [2026 삼성 SCPC AI 챌린지](https://github.com/jun5007/dacon-2026-samsung-scpc-ai) | 215/640 (상위 33.6%) | [DACON](https://dacon.io/competitions/official/236730/overview/) |
+| [BARAM 2026 풍력발전량 예측](https://github.com/jun5007/dacon-2026-baram-wind-forecast) | 43/985 (상위 4.4%) | [DACON](https://dacon.io/competitions/official/236727/overview/) |
+| [신문과 방송 독자 데이터 분석](https://github.com/jun5007/dacon-2025-news-reader-analysis) | 13/46 (상위 28.3%) | [DACON](https://dacon.io/competitions/official/236606/overview/) |
+| [선박 식별 매칭](https://github.com/jun5007/dacon-2026-port-ai-matching) | 322/468 (상위 68.8%) | [DACON](https://dacon.io/competitions/official/236771/overview/) |
+| [딥보이스 탐지](https://github.com/jun5007/dacon-2026-deepvoice-detection) | 372/480 (상위 77.5%) | [DACON](https://dacon.io/competitions/official/236749/overview/) |
 
 실제 웹사이트에서는 개인 경진대회 성과를 프로젝트 저장소와 구분해 소개합니다. 해당하는 경우 Public과 Final Private 결과를 따로 표시하며, Public 순위를 비공개 데이터 일반화 성능의 증거로 해석하지 않습니다.
 
