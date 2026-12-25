@@ -23,7 +23,7 @@ The two pages are maintained with the same project order and factual scope. Lang
 
 - **[News, Search Trends & Stock-Market Response](https://github.com/jun5007/issue-stock-eda)** — Team EDA project. I contributed to joint data collection, completed final data consolidation, and produced the main visualizations. Original data are excluded; historical numerical findings are explicitly marked as unverified.
 - **[Evidence-Grounded Music Recommendation Prototype](https://github.com/jun5007/ai-music-scout)** — An individual unfinished prototype connecting natural-language preference parsing, metadata search, Python validation rules, and a FastAPI demo. A 5,000-song semantic-search pilot and 60-song synthetic demo are documented; human-rated recommendation quality and full-scale performance are not verified.
-- **GIGIL Metama — AI & Innovation Intern, June–July 2026** — Researched AI/ML approaches, data requirements, UX direction, and implementation options; incorporated team-lead feedback into presentation materials and presented in English. Client identity, project topic, internal data, and materials remain confidential. No commercial launch or field-performance claim is made.
+- **GIGIL Metama — AI & Innovation Intern, June–July 2026** — Researched AI/ML approaches and used GPT and Codex to develop an ML model and Flask web demo. Demonstrated the prototype to staff, presented twice in English, and incorporated feedback. Original source code is not currently available in publishable form. Client identity, project topic, internal data, and materials remain confidential. No commercial launch or field-performance claim is made.
 
 ## Competition Records
 
@@ -32,12 +32,12 @@ The two pages are maintained with the same project order and factual scope. Lang
 | Repository | Official rank | Official competition |
 |---|---|---|
 | [ETRI Human Understanding AI](https://github.com/jun5007/dacon-etri-human-understanding-2026) | 118/409 | [DACON](https://dacon.io/competitions/official/236690/overview/) |
-| [2026 SKKU Multimodal AI Bias Challenge](https://github.com/jun5007/dacon-2026-multimodal-ai-bias) | 33/263 (상위 12.5%) | [DACON](https://dacon.io/competitions/official/236722/overview/) |
-| [2026 Samsung SCPC AI Challenge](https://github.com/jun5007/dacon-2026-samsung-scpc-ai) | 215/640 (상위 33.6%) | [DACON](https://dacon.io/competitions/official/236730/overview/) |
-| [BARAM 2026 Wind Power Forecasting](https://github.com/jun5007/dacon-2026-baram-wind-forecast) | 43/985 (상위 4.4%) | [DACON](https://dacon.io/competitions/official/236727/overview/) |
-| [2025 Newspaper & Broadcasting Reader Analysis](https://github.com/jun5007/dacon-2025-news-reader-analysis) | 13/46 (상위 28.3%) | [DACON](https://dacon.io/competitions/official/236606/overview/) |
-| [2026 Port AI Entity Matching](https://github.com/jun5007/dacon-2026-port-ai-matching) | 322/468 (상위 68.8%) | [DACON](https://dacon.io/competitions/official/236771/overview/) |
-| [2026 Deepvoice Detection](https://github.com/jun5007/dacon-2026-deepvoice-detection) | 372/480 (상위 77.5%) | [DACON](https://dacon.io/competitions/official/236749/overview/) |
+| [2026 SKKU Multimodal AI Bias Challenge](https://github.com/jun5007/dacon-2026-multimodal-ai-bias) | 33/263 (top 12.5%) | [DACON](https://dacon.io/competitions/official/236722/overview/) |
+| [2026 Samsung SCPC AI Challenge](https://github.com/jun5007/dacon-2026-samsung-scpc-ai) | 215/640 (top 33.6%) | [DACON](https://dacon.io/competitions/official/236730/overview/) |
+| [BARAM 2026 Wind Power Forecasting](https://github.com/jun5007/dacon-2026-baram-wind-forecast) | 43/985 (top 4.4%) | [DACON](https://dacon.io/competitions/official/236727/overview/) |
+| [2025 Newspaper & Broadcasting Reader Analysis](https://github.com/jun5007/dacon-2025-news-reader-analysis) | 13/46 (top 28.3%) | [DACON](https://dacon.io/competitions/official/236606/overview/) |
+| [2026 Port AI Entity Matching](https://github.com/jun5007/dacon-2026-port-ai-matching) | 322/468 (top 68.8%) | [DACON](https://dacon.io/competitions/official/236771/overview/) |
+| [2026 Deepvoice Detection](https://github.com/jun5007/dacon-2026-deepvoice-detection) | 372/480 (top 77.5%) | [DACON](https://dacon.io/competitions/official/236749/overview/) |
 
 The live portfolio lists individual competition outcomes separately from the project repositories. Public-stage and Final Private results are shown separately where applicable; a Public leaderboard position is not presented as evidence of private-set generalization.
 
