@@ -691,3 +691,33 @@ footer a {
     transition: none;
   }
 }
+
+
+/* Evidence-first, responsive extension; existing content retained. */
+.intro { min-height: unset; padding: clamp(48px,8vw,96px) 0 36px; }
+.route-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 28px}
+.route-card {display:flex; flex-direction:column; gap:7px; padding:18px; background:var(--surface); border:1px solid var(--line); border-radius:10px; text-decoration:none}
+.route-card strong {color:var(--green);font-size:16px}
+.route-card span {font-size:13px;color:var(--muted)}
+.route-card:hover {border-color:var(--green)}
+.evidence-group {scroll-margin-top:130px;margin:24px 0}
+.evidence-group h3 {font-size:19px;margin-bottom:10px}
+.evidence-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.evidence-card {margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}
+.evidence-card>a {display:block;background:#eef0eb;padding:12px}
+.evidence-card img {display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:white}
+.evidence-card figcaption {padding:15px 18px 19px}
+.evidence-card h4 {font-size:17px;margin-bottom:6px}
+.evidence-card p,.evidence-note {font-size:14px;color:var(--muted);margin:8px 0}
+.timeline {list-style:none;margin:0;padding:0;border-left:3px solid var(--green)}
+.timeline li {display:grid;grid-template-columns:150px 1fr;gap:14px;margin:0 0 10px;padding:14px 20px;background:var(--surface);border-radius:0 8px 8px 0}
+.timeline time {font-weight:700;color:var(--green)}
+.case-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.case-grid>div {border:1px solid var(--line);background:var(--surface);padding:20px;border-radius:10px}
+.case-grid h3 {font-size:18px;margin-bottom:8px}
+.case-grid p {margin:0}
+.skill-evidence {list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.skill-evidence li {background:var(--surface);padding:12px 16px;border:1px solid var(--line);border-radius:8px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+article[id] {scroll-margin-top:150px}
+@media (max-width:760px){.route-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.evidence-grid,.case-grid{grid-template-columns:1fr}.timeline li{grid-template-columns:1fr;gap:4px}.evidence-group,article[id]{scroll-margin-top:170px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -68,3 +68,13 @@
 - [GitHub 프로필](https://github.com/jun5007)
 
 실제 웹사이트에서 공개 검토 대상으로 연결한 프로젝트만 여기에 소개합니다. 비공개 팀 저장소와 기밀 인턴십 검토 자료는 의도적으로 제외합니다.
+
+
+## 지원 자료 및 시각적 근거
+
+- [1페이지 이력서(한국어)](downloads/seokjun-lee-cv-ko.pdf) · [English](downloads/seokjun-lee-cv-en.pdf)
+- [3페이지 포트폴리오(한국어)](downloads/seokjun-lee-portfolio-ko.pdf) · [English](downloads/seokjun-lee-portfolio-en.pdf)
+- [실제 프로젝트 근거 갤러리](https://jun5007.github.io/ko/#evidence) · [이미지 출처](assets/evidence/README.md)
+- [평가 근거 및 공개 범위](docs/EVIDENCE_AND_PUBLICATION.md)
+
+`python scripts/check_portfolio.py`로 로컬 링크, 언어별 구조를 확인한다. GitHub Actions에서는 데스크톱·태블릿·모바일 Chromium 검사도 실행한다. 지원 자료 HTML은 `python scripts/generate_application_materials.py`로 생성한다. PDF 생성은 Linux DejaVu Sans 글꼴 및 `reportlab`, `lxml`, `pillow`, `pymupdf`가 필요하며 `python scripts/render_application_materials.py`를 실행한다. 재생성 후 PDF를 육안 확인한다.
