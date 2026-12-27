@@ -78,3 +78,5 @@ Only projects linked from the live portfolio and intended for public review are 
 - [Evaluation provenance and publication scope](docs/EVIDENCE_AND_PUBLICATION.md)
 
 Run `python scripts/check_portfolio.py` for offline checks. The GitHub Actions workflow also runs Chromium smoke tests at desktop, tablet and mobile dimensions. To regenerate the application material HTML, run `python scripts/generate_application_materials.py`. PDF rendering uses `reportlab`, `lxml`, `pillow`, `pymupdf` and Linux DejaVu Sans fonts; run `python scripts/render_application_materials.py`. Review PDF pages visually after regeneration.
+
+- [Engineering and research evidence map](docs/ENGINEERING_REVIEW.md): architecture, verification boundaries, and technical discussion topics across public projects.
