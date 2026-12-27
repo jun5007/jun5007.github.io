@@ -78,3 +78,5 @@
 - [평가 근거 및 공개 범위](docs/EVIDENCE_AND_PUBLICATION.md)
 
 `python scripts/check_portfolio.py`로 로컬 링크, 언어별 구조를 확인한다. GitHub Actions에서는 데스크톱·태블릿·모바일 Chromium 검사도 실행한다. 지원 자료 HTML은 `python scripts/generate_application_materials.py`로 생성한다. PDF 생성은 Linux DejaVu Sans 글꼴 및 `reportlab`, `lxml`, `pillow`, `pymupdf`가 필요하며 `python scripts/render_application_materials.py`를 실행한다. 재생성 후 PDF를 육안 확인한다.
+
+- [개발·연구 근거 지도](docs/ENGINEERING_REVIEW.md): 공개 프로젝트별 아키텍처, 검증 범위와 기술 토론 질문.
