@@ -68,3 +68,13 @@ The live portfolio distinguishes competition outcomes from technical validation.
 - [GitHub profile](https://github.com/jun5007)
 
 Only projects linked from the live portfolio and intended for public review are described here. Private team repositories and confidential internship review materials are intentionally excluded.
+
+
+## Application materials and visual evidence
+
+- [One-page CV (EN)](downloads/seokjun-lee-cv-en.pdf) · [한국어](downloads/seokjun-lee-cv-ko.pdf)
+- [Three-page portfolio (EN)](downloads/seokjun-lee-portfolio-en.pdf) · [한국어](downloads/seokjun-lee-portfolio-ko.pdf)
+- [Evidence gallery](https://jun5007.github.io/#evidence) · [Asset provenance](assets/evidence/README.md)
+- [Evaluation provenance and publication scope](docs/EVIDENCE_AND_PUBLICATION.md)
+
+Run `python scripts/check_portfolio.py` for offline checks. The GitHub Actions workflow also runs Chromium smoke tests at desktop, tablet and mobile dimensions. To regenerate the application material HTML, run `python scripts/generate_application_materials.py`. PDF rendering uses `reportlab`, `lxml`, `pillow`, `pymupdf` and Linux DejaVu Sans fonts; run `python scripts/render_application_materials.py`. Review PDF pages visually after regeneration.
