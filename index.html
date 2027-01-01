@@ -134,7 +134,7 @@
 <div class="project-details">
 <div><span>Forecast Method</span><strong>17 regions × 96 months (2018–2025), 1,632 rows. Model selection through 2023, interval calibration on 2024, and a final 2025 test kept in time order</strong></div>
 <div><span>Forecast Result</span><strong>Ridge regression reached a 2025 RMSE of 0.2681: 23.4% lower than a last-month baseline. It is 9.3% lower than a seasonal baseline, but that difference is uncertain</strong></div>
-<div><span>LLM Service</span><strong>The LLM can call only five allowlisted tools while pandas does the calculations; answers are blocked when key figures differ from tool results. 67 automated tests passed using a mock LLM</strong></div>
+<div><span>LLM Service</span><strong>The LLM can call only five allowlisted tools while pandas does the calculations; answers are blocked when key figures differ from tool results. 76 automated tests passed in the latest public CI (mock LLM; live model unverified)</strong></div>
 <div><span>Limitations</span><strong>The 90% prediction interval covered only 75.0% of cases. The public service uses synthetic data, not real statistics, and answer accuracy with a real LLM is unmeasured</strong></div>
 </div>
 <div class="tags"><span>Python</span><span>scikit-learn</span><span>Public Data</span><span>Conformal Prediction</span><span>Tool Calling</span><span>Streamlit</span></div>
@@ -171,19 +171,21 @@
       <section class="section" id="experiments" aria-labelledby="experiments-title">
         <div class="section-heading">
           <p class="eyebrow">Learning in Public</p>
-          <h2 id="experiments-title">Unfinished Experiment &amp; Retrospective</h2>
+          <h2 id="experiments-title">Music Retrieval Project &amp; Retrospective</h2>
         </div>
         <article class="project-card">
-          <div class="project-meta"><span>2026</span><span>Individual Prototype</span><span>Unfinished</span></div>
-          <h3>Evidence-Grounded Music Recommendation Prototype</h3>
-          <p>A music search and recommendation experiment using preference parsing, metadata retrieval, Python validation rules, and a FastAPI UI.</p>
+          <div class="project-meta"><span>2026</span><span>Individual Project</span><span>Research Prototype</span></div>
+          <h3>AI Music Scout — Evidence-Grounded Music Retrieval</h3>
+          <p>A music-information retrieval project connecting Qwen3-4B preference parsing, multilingual-E5 retrieval, Python evidence validation, and a FastAPI UI.</p>
           <div class="project-details">
-            <div><span>Reached</span><strong>Catalog pipeline, 5,000-song semantic-search pilot, 60-song synthetic demo</strong></div>
+            <div><span>Historical Implementation</span><strong>414,737-track metadata catalog; 5,000-track semantic-search pilot; GPU run on 3 scenarios, 18 recommendations</strong></div>
+            <div><span>Verification Scope</span><strong>161 passing original-project regression tests; public export: 60-track synthetic demo and 1 CI smoke test</strong></div>
             <div><span>Not Verified</span><strong>Human-rated recommendation quality and full-scale performance</strong></div>
             <div><span>Why It Is Here</span><strong>Documents design decisions, limits, and lessons rather than claiming a finished service</strong></div>
           </div>
           <div class="project-links">
             <a class="text-link" href="https://github.com/jun5007/ai-music-scout">Experiment Repository</a>
+            <a class="text-link" href="https://github.com/jun5007/ai-music-scout/blob/main/docs/EXPERIMENT_RESULTS.md">Experiment Record</a>
             <a class="text-link" href="https://github.com/jun5007/ai-music-scout/blob/main/docs/PROJECT_RETROSPECTIVE.md">Retrospective</a>
           </div>
         </article>
@@ -206,7 +208,7 @@
             <ul class="competition-results">
               <li><span>Scope</span><strong>Participation &amp; validation retrospective</strong></li>
             </ul>
-            <p class="result-source">Records document selection using Public scores and an attempted label-inference experiment. Neither rank is promoted as an achievement; historical scores and limitations remain in the repository. <a class="text-link" href="https://dacon.io/competitions/official/236690/overview/rules">Competition rules</a>.</p>
+            <p class="result-source">Individual competition participation and validation retrospective. Experiments used features from 12 sensor logs and per-target LightGBM models for seven targets. Historical records: Public 1st (0.50143), Final Private 118th/409 (0.59183), 195 submissions (account record checked 2026-12-25). Public-score-based candidate selection and an attempted label-inference experiment are documented; ranks are not evidence of generalization, an award or compliance. The public refactor has not reproduced either score. <a class="text-link" href="https://dacon.io/competitions/official/236690/overview/rules">Competition rules</a>.</p>
             <div class="project-links">
               <a class="text-link" href="https://github.com/jun5007/dacon-etri-human-understanding-2026">GitHub repository</a>
               <a class="text-link" href="https://www.dacon.io/competitions/official/236690/leaderboard">Leaderboard</a>

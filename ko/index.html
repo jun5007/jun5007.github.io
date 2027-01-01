@@ -133,7 +133,7 @@
 <div class="project-details">
 <div><span>예측 방법</span><strong>17개 시도 × 96개월(2018~2025), 1,632행. 2023년까지 모델 선택, 2024년 예측구간 보정, 2025년 최종 평가로 시간 순서를 분리</strong></div>
 <div><span>예측 결과</span><strong>Ridge 회귀의 2025년 RMSE 0.2681. 직전 달 값 대비 23.4% 감소. 계절 기준모형보다는 9.3% 낮지만 이 차이는 불확실함</strong></div>
-<div><span>LLM 서비스</span><strong>허용된 분석 도구 5개만 호출하고 계산은 pandas가 수행. 핵심 수치가 도구 결과와 다르면 답변 차단. 모의 LLM을 쓴 자동 테스트 67개 통과</strong></div>
+<div><span>LLM 서비스</span><strong>허용된 분석 도구 5개만 호출하고 계산은 pandas가 수행. 핵심 수치가 도구 결과와 다르면 답변 차단. 최신 공개 CI 자동 테스트 76개 통과(모의 LLM 사용, 실제 LLM 미검증)</strong></div>
 <div><span>한계</span><strong>90% 예측구간의 실제 적중률은 75.0%. 서비스 공개본은 실제 통계가 아닌 가상 데이터를 쓰고, 실제 LLM의 답변 정확도는 미측정</strong></div>
 </div>
 <div class="tags"><span>Python</span><span>scikit-learn</span><span>공공데이터</span><span>Conformal Prediction</span><span>Tool Calling</span><span>Streamlit</span></div>
@@ -170,19 +170,21 @@
       <section class="section" id="experiments" aria-labelledby="experiments-title">
         <div class="section-heading">
           <p class="eyebrow">실험과 회고</p>
-          <h2 id="experiments-title">미완료 실험</h2>
+          <h2 id="experiments-title">음악 정보 검색 프로젝트 및 회고</h2>
         </div>
         <article class="project-card">
-          <div class="project-meta"><span>2026</span><span>개인 프로토타입</span><span>미완료</span></div>
-          <h3>근거 검증형 음악 추천 실험</h3>
-          <p>자연어 취향 구조화, 음악 메타데이터 검색, Python 검증 규칙과 FastAPI 화면을 연결한 실험입니다.</p>
+          <div class="project-meta"><span>2026</span><span>개인 프로젝트</span><span>연구 프로토타입</span></div>
+          <h3>AI Music Scout — 근거 검증형 음악 정보 검색</h3>
+          <p>Qwen3-4B 취향 구조화, multilingual-E5 검색, Python 근거 검증과 FastAPI 화면을 연결한 음악 정보 검색·추천 프로젝트입니다.</p>
           <div class="project-details">
-            <div><span>진행한 범위</span><strong>카탈로그 구축, 5,000곡 의미 검색 파일럿, 합성 60곡 데모</strong></div>
+            <div><span>원본 구현 범위</span><strong>414,737곡 메타데이터 카탈로그, 5,000곡 의미 검색 파일럿, GPU 3개 시나리오·18곡 추천 실행</strong></div>
+            <div><span>검증 범위</span><strong>원본 회귀 테스트 161개 통과 기록, 공개본 합성 60곡 데모 및 CI 테스트 1개</strong></div>
             <div><span>검증하지 못한 부분</span><strong>사람이 평가한 추천 품질과 전체 규모 성능</strong></div>
             <div><span>공개 이유</span><strong>완성 서비스가 아니라 설계 판단, 한계와 배운 점을 기록</strong></div>
           </div>
           <div class="project-links">
             <a class="text-link" href="https://github.com/jun5007/ai-music-scout">실험 저장소</a>
+            <a class="text-link" href="https://github.com/jun5007/ai-music-scout/blob/main/docs/EXPERIMENT_RESULTS.md">실험 기록</a>
             <a class="text-link" href="https://github.com/jun5007/ai-music-scout/blob/main/docs/PROJECT_RETROSPECTIVE.md">회고</a>
           </div>
         </article>
@@ -205,7 +207,7 @@
             <ul class="competition-results">
               <li><span>공개 범위</span><strong>참가 및 검증 회고</strong></li>
             </ul>
-            <p class="result-source">Public 점수에 따른 후보 선택과 정답 추정 시도가 기록되어 있습니다. 순위를 성과로 내세우지 않으며 과거 점수 및 한계는 저장소에 보존합니다. <a class="text-link" href="https://dacon.io/competitions/official/236690/overview/rules">대회 규정</a>.</p>
+            <p class="result-source">개인 참가 및 검증 회고. 12종 센서 로그로 특성을 만들고 7개 타깃별 LightGBM 모델을 실험했습니다. 기록된 과거 결과는 Public 1위(0.50143), Final Private 118위/409(0.59183), 제출 195회입니다(2026-12-25 공식 계정 확인 기록). Public 점수에 의존한 후보 선택과 정답 추정 시도가 기록되어 있으므로 순위는 모델 일반화 성능·수상·규정 적합성의 근거로 제시하지 않습니다. 공개 코드는 대회 후 재구성본이며 두 점수를 재현하지 않았습니다. <a class="text-link" href="https://dacon.io/competitions/official/236690/overview/rules">대회 규정</a>.</p>
             <div class="project-links">
               <a class="text-link" href="https://github.com/jun5007/dacon-etri-human-understanding-2026">GitHub 저장소</a>
               <a class="text-link" href="https://www.dacon.io/competitions/official/236690/leaderboard">리더보드</a>
